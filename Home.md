@@ -6,13 +6,18 @@ Four Euclidean Rings (length 0-32 steps)
 
 OPs: 
 
+ARC.RST
+reset/sync of all ring steps to 0
+HINT: e.g. add to a script for external reset
+
+
 ARC.SYNC x
-1 on - all rings are synced 
+1 on - all rings are synced [default]
        EUCL Mode - to the slowest (longest) ring
 0 off
 
 ARC.LEN x
-x - length of pattern
+x - length of pattern [default 16]
 
 ARC.PHASE x y
 x - Ring (0-4)
