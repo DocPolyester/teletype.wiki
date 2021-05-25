@@ -1,4 +1,4 @@
-ARC Integration for Teletype :
+ARC Clone ([Link](https://github.com/TheSlowGrowth/MonomeArcClone)) Integration for Teletype:
 
 Mode 1(EUCL)
 
