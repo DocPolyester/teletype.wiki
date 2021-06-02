@@ -1,6 +1,9 @@
 ARC Clone ([Link](https://github.com/TheSlowGrowth/MonomeArcClone)) Integration for Teletype:
 
 Mode 1(EUCL)
+Mode 2(pitch)
+Mode 3(max Val 0-64) - e.g. for slew rate, length or others
+Mode 4(min Val 0-64) - e.g. for Start of pattern or others
 
 Four Euclidean Rings (length 0-32 steps)
 
@@ -22,3 +25,13 @@ x - length of pattern [default 16]
 ARC.PHASE x y
 x - Ring (0-4)
 y - step / phase offset
+
+
+ARC.MODE x y
+X - Ring (0-4)
+Y - see above (0 Euclidean,1 Pitch, 2 Max Val, 3 Min Val)
+
+ARC.VAL x - get current value of ring x
+x - Ring (0-4)
+
+
