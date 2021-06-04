@@ -1,11 +1,9 @@
 # ARC Clone ([Link](https://github.com/TheSlowGrowth/MonomeArcClone)) Integration for Teletype:
 
-Mode 1(EUCL)
-Mode 2(pitch)
-Mode 3(max Val 0-64) - e.g. for slew rate, length or others
-Mode 4(min Val 0-64) - e.g. for Start of pattern or others
-
-Four Euclidean Rings (length 0-32 steps)
+Mode 1(Euclidean controller mode)<br>
+Mode 2(pitch display mode) <br>
+Mode 3(max Val display mode 0-64) - e.g. for slew rate, length or others <br>
+Mode 4(min Val display mode 0-64) - e.g. for Start of pattern or others <br>
 
 ## OPs: 
 
