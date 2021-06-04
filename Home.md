@@ -7,12 +7,10 @@ Mode 4(min Val 0-64) - e.g. for Start of pattern or others
 
 Four Euclidean Rings (length 0-32 steps)
 
-OPs: 
+## OPs: 
 
 ### ARC.RST
-reset/sync of all ring steps to 0 <br>
-HINT: e.g. add to a script for external reset
-
+reset/sync of all ring steps to 0
 
 ### ARC.SYN x
 1 on - all rings are synced [default] ; in EUCL Mode to the slowest (longest) ring <br>
@@ -27,7 +25,6 @@ y - step / phase offset
 
 ### ARC.MO  y
 y - set mode of all rings (0 Euclidean,1 Pitch, 2 Max Val, 3 Min Val)
-
 
 ### ARC.MO.N x y
 x - Ring (0-4)<br>
