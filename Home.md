@@ -9,31 +9,35 @@ Mode 5 - config control mode to set phase for Euclidean mode
 
 ## OPs: 
 
-### ARC.RST
-reset/sync of all ring steps to 0
-
-### ARC.SYN x
-1 on - all rings are synced [default] ; in EUCL Mode to the slowest (longest) ring <br>
-0 off
-
-### ARC.LEN x 
-x - length of pattern [default 16]
-
-### ARC.PHA x y
-x - Ring (1-4), 0 all<br>
-y - step / phase offset
-
 ### ARC.MO x y
 x - Ring (1-4),0 all<br>
 y - set display/control mode  (0 Euclidean,1 Pitch, 2 Max Val, 3 Min Val)
 
-### ARC.VAL x 
-get/set current value of ring x
+### ARC.VAL x y
+get/set current value of ring x, in mode Pitch, Max Val, Min Val this value will be displayed by the rings LEDs.
 x - Ring (1-4), [for set 0 = all]<br>
 y - value (0-64)
 
-### ARC.SCR x 
-start a script at each Euclidean (only in control mode 0)
+### ARC.LEN x y
+in Euclidean mode this is the length of the pattern
+x - Ring (1-4), 0 all<br>
+x - length of pattern [default 16]
+
+### ARC.PHA x y
+In Euclidean mode this is the phase offset
+x - Ring (1-4), 0 all<br>
+y - step / phase offset
+
+
+### ARC.SCR x y
+In Euclidean mode each trigger can start a script
 x - Ring (1-4), [for set 0 = all]<br>
 y - value (1-8) script to start
 
+### ARC.RST
+In Euclidean mode this reset/sync of all ring steps to 0
+
+### ARC.SYN x
+In Euclidean mode with this all pattern can be synced 
+1 on - all rings are synced [default] ; in EUCL Mode to the slowest (longest) ring <br>
+0 off
